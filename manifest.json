@@ -1,0 +1,27 @@
+{
+  "name": "QRハリツケ｜QRコードのシール",
+  "short_name": "QRハリツケ",
+  "description": "動画・フォーム・資料のURLを並べると、ちょうどよい大きさ（15〜60mm）のQRコードを、見出しつきでA4にならべて印刷できます。1つのQRを人数分ずらっと（配る・貼る用）、複数を一覧で（掲示用）、教室にはる大きなポスター版も。読み取り確",
+  "id": "/qr-haritsuke/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f172a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
